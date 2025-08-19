@@ -1,0 +1,27 @@
+{
+  "name": "nft-market-scripts",
+  "version": "1.0.0",
+  "description": "Automated scripts for NFT Market operations",
+  "main": "listNFT.js",
+  "scripts": {
+    "list": "node listNFT.js",
+    "list-new": "node listNFT.js --price 100 --days 7",
+    "list-existing": "node listNFT.js --tokenId 1 --price 50 --days 3",
+    "buy": "node buyNFT.js",
+    "buy-nft": "node buyNFT.js",
+    "transfer": "node transferToken.js",
+    "transfer-token": "node transferToken.js"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  },
+  "keywords": [
+    "nft",
+    "ethereum",
+    "blockchain",
+    "marketplace",
+    "automation"
+  ],
+  "author": "NFT Market Team",
+  "license": "MIT"
+}
